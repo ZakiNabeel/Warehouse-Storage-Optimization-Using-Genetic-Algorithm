@@ -1,0 +1,21 @@
+id,name,weight,category,fragile,hazardous,temp_ctrl,demand
+P1,Glass Bottles,20,Beverage,True,False,False,Medium
+P2,Frozen Meat,30,Food,False,False,True,High
+P3,Cleaning Acid,10,Chemical,False,True,False,Low
+P4,Rice Bags,50,Grocery,False,False,False,High
+P5,Ceramic Plates,15,Kitchenware,True,False,False,Medium
+P6,Ice Cream,25,Food,False,False,True,High
+P7,Detergent,12,Chemical,False,True,False,Medium
+P8,Chips Carton,8,Snacks,False,False,False,High
+P9,Olive Oil Bottles,18,Grocery,True,False,False,Medium
+P10,Industrial Bleach,22,Chemical,False,True,False,Low
+P11,Yogurt Cartons,14,Food,False,False,True,High
+P12,Flour Bags,45,Grocery,False,False,False,High
+P13,Wine Bottles,16,Beverage,True,False,False,Medium
+P14,Paint Cans,28,Chemical,False,True,False,Low
+P15,Biscuit Boxes,6,Snacks,False,False,False,High
+P16,Motor Oil,35,Chemical,False,True,False,Low
+P17,Frozen Fish,20,Food,False,False,True,High
+P18,Bubble Wrap Rolls,10,Packaging,True,False,False,Medium
+P19,Wheat Sacks,40,Grocery,False,False,False,High
+P20,Hand Sanitizer,8,Chemical,True,False,False,Medium
